@@ -1,0 +1,8 @@
+This Project is used for myself to learn python. 
+Since i already know a couple other languages it is not about learning to program but especially learn the syntax and best practices of python.
+Maybe you can do comparisons to my main language C#
+I want to learn it to become a better AI Engineer.
+My first project on my learning journey will be to program the real live party game "Who am I". 
+The game will be hosted on a server in my local network and should act as a host to a website where people in the same network can input the real names of all players that are playing.
+Each of the players can then choose to add the target name of another player but not their own.
+Each person can see the names of all the other players but not their own. 
